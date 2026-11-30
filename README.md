@@ -52,6 +52,12 @@ Close out completed work by updating documentation to match the current implemen
 
 See [the skill definition](skills/session-closeout/SKILL.md).
 
+### `surprise-me`
+
+Break out of default styles and predictable outputs on any creative or open-ended request (code, tools, HTML pages, visuals, writing, decks, prototypes, or workspace explorations) by ruling out the median default, locking an unexpected direction in a craft contract, building with real substance, and verifying the real output against that contract.
+
+See [the skill definition](skills/surprise-me/SKILL.md).
+
 ### `write-as-poteto`
 
 Write, review, or fix a `SKILL.md` using poteto's conventions for intent, triggers, structure, naming, prose, and deliverables.
