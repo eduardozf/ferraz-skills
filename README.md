@@ -16,6 +16,12 @@ Improve a piece of work in rounds until independent reviewer agents each score i
 
 See [the skill definition](skills/bar-raiser/SKILL.md).
 
+### `be-delusional`
+
+Solve a task by rejecting safe incremental tweaks and pursuing ambitious, unconventional paths that normally get ruled out as too hard, such as architectural or runtime replacements, radical deletions, full-history systematization, or formal verification, locked to hard invariants and objective verification.
+
+See [the skill definition](skills/be-delusional/SKILL.md).
+
 ### `context-pollution`
 
 Keep task context focused by avoiding unnecessary content, tracking verified facts, removing outdated instructions, and recovering cleanly when context becomes polluted.
