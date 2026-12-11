@@ -34,6 +34,12 @@ Review an existing interface for contradictions, broken states, polish gaps, and
 
 See [the skill definition](skills/design-consistency-review/SKILL.md).
 
+### `i-have-adhd`
+
+Shape replies in the session for low working-memory load: next action first, numbered steps, progress restated each turn, separated tangents, visible completed work, and no preambles or closers. Stays active until you ask to return to normal mode. Adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd).
+
+See [the skill definition](skills/i-have-adhd/SKILL.md).
+
 ### `investigate`
 
 Investigate bugs or explain code behavior without changing the project. Return a technical draft separating evidence, hypotheses, and remaining unknowns.
