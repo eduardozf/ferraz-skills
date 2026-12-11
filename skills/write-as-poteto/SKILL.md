@@ -4,8 +4,8 @@ description: >-
   Write, review, or improve skills using poteto's conventions: explicit intent,
   compact workflows, precise language, and reusable tools for deterministic work.
   Use for "write as poteto", /write-as-poteto, "write a skill", "turn this into a
-  skill", "review this SKILL.md", "why isn't my skill triggering", "cria uma
-  skill pra isso", or edits to a skill's instructions or triggering description.
+  skill", "review this SKILL.md", "why isn't my skill triggering", or
+  edits to a skill's instructions or triggering description.
   Own skill authoring; poteto-mode owns the broader engineering approach. Exclude
   ordinary prose editing, standalone evaluation systems, and engineering work
   that does not involve authoring a skill.

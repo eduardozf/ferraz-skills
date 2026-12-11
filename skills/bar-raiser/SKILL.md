@@ -7,7 +7,7 @@ description: >-
   target counts only when a blind round confirms it. Requires T3 Code's
   orchestrator tools. Use when the user says "bar-raiser", /bar-raiser, "run
   the reviewer loop", "review until it scores 9", "loop until both reviewers
-  give 9/10", "até os revisores darem nota 9", or otherwise asks to revise
+  give 9/10", or otherwise asks to revise
   work until reviewers reach a target score. Not for a single review or
   second opinion, even one that names a score, such as a one-off code review
   of a PR or diff.

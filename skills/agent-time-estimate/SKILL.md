@@ -5,7 +5,7 @@ description: >-
   measured from the user's real agent runs, plus the time the user spends
   reviewing. Converts estimated tool calls into time with a bundled script
   instead of guessing in human time. Use when the user asks "how long will this
-  take", "quanto tempo vai levar", "estima o tempo", "time estimate", "ETA", or
+  take", "time estimate", "ETA", or
   /agent-time-estimate, or when a plan or reply would state a duration for agent
   work. Not for estimating work a human team will do by hand, or for measuring
   how long a past run took, which the run's timestamps answer.
