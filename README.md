@@ -28,23 +28,11 @@ Keep task context focused by avoiding unnecessary content, tracking verified fac
 
 See [the skill definition](skills/context-pollution/SKILL.md).
 
-### `design-consistency-review`
-
-Review an existing interface for contradictions, broken states, polish gaps, and missing capabilities, then render an evidence-backed HTML report. The skill works from source code, screenshots, live applications, design files, and existing feedback.
-
-See [the skill definition](skills/design-consistency-review/SKILL.md).
-
 ### `i-have-adhd`
 
 Shape replies in the session for low working-memory load: next action first, numbered steps, progress restated each turn, separated tangents, visible completed work, and no preambles or closers. Stays active until you ask to return to normal mode. Adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd).
 
 See [the skill definition](skills/i-have-adhd/SKILL.md).
-
-### `investigate`
-
-Investigate bugs or explain code behavior without changing the project. Return a technical draft separating evidence, hypotheses, and remaining unknowns.
-
-See [the skill definition](skills/investigate/SKILL.md).
 
 ### `poteto-mode`
 
@@ -75,6 +63,13 @@ See [the skill definition](skills/write-as-poteto/SKILL.md).
 Shape repository instructions in "Theo style" or "T3 Code style" when writing or updating `AGENTS.md`.
 
 See [the skill definition](skills/theo-agent-guidance/SKILL.md).
+
+## Deprecated skills
+
+These skills are archived for reference and no longer appear in the installer.
+
+- [`design-consistency-review`](deprecated/design-consistency-review/README.md)
+- [`investigate`](deprecated/investigate/README.md)
 
 ## Install
 

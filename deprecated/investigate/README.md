@@ -5,6 +5,8 @@ description: Investigate bugs, issues, unexpected behavior, or implementation de
 
 # Investigate
 
+> **Deprecated.** This skill is archived for reference.
+
 Investigate the requested problem without modifying anything.
 
 ## Rules
