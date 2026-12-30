@@ -11,6 +11,8 @@ description: >-
 
 # Design consistency review
 
+> **Deprecated.** This skill is archived for reference.
+
 Inventory the interface, compare equivalent contexts, and report supported findings with concrete actions. Distinguish contradictions from broken behavior, missing capabilities, and personal preference.
 
 ## 1. Establish scope and evidence
